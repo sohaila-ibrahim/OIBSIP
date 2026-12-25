@@ -1,5 +1,7 @@
 # FitCore Gym | Landing Page
 
+[Live Demo](https://fitcore-gym-iota.vercel.app/)
+
 A responsive landing page for a fictional fitness club, created with HTML, CSS and vanilla JavaScript.
 
 ## Features
