@@ -1,35 +1,37 @@
-# FitCore Gym - Landing Page
+# FitCore Gym | Landing Page
 
-A responsive landing page for a fictional gym, built with HTML5 and CSS3 only (no JavaScript).
+A responsive landing page for a fictional fitness club, created with HTML, CSS and vanilla JavaScript.
 
 ## Features
-- Sticky navigation bar with smooth-scroll links
-- Hero section with headline, subheadline and call-to-action buttons
-- Sections: Why Choose Us, Features, Testimonials, Stats, Membership form
-- Footer with contact info and social links
-- Consistent colour palette and typography
-- Fully responsive using Flexbox and media queries
 
-## Tech Stack
-HTML5, CSS3
+- Hero section with links to the membership form and club information
+- Sections for equipment, trainers, opening hours and services
+- Member testimonials and club statistics
+- Membership form with browser validation and a local demo confirmation
+- Responsive layouts for desktop and mobile
 
-## Project Structure
-- `index.html`: page structure
-- `css/style.css`: styling and responsive rules
-- `Images/`: images used in the page
-- `screenshot/`: screenshots of the project
+The membership form is a front-end demo. It does not send or store submissions.
 
-## How to Run
-Open `index.html` in any browser.
+## Run locally
+
+Open `index.html` in a browser. No installation is required.
+
+## Project structure
+
+```text
+index.html       Page content
+css/style.css    Styling and responsive layouts
+js/demo.js       Local form confirmation
+Images/          Page images
+screenshot/      Project screenshots
+```
 
 ## Screenshots
 
-![Screenshot 1](screenshot/image1.png)
-![Screenshot 2](screenshot/image2.png)
-![Screenshot 3](screenshot/image3.png)
-![Screenshot 4](screenshot/image4.png)
-![Screenshot 5](screenshot/image5.png)
-![Screenshot 6](screenshot/image6.png)
+![FitCore hero section](screenshot/image1.png)
+
+More screenshots are available in the `screenshot/` directory.
 
 ## Author
-Sohaila Ibrahim, Oasis Infobyte SIP (Web Development & Designing, Level 1, Task 1)
+
+Sohaila Ibrahim · Oasis Infobyte SIP, Web Development & Designing
